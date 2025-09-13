@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folium</title>
+    
+</head>
+<body>
+    <h1>Folium</h1>
+
+    <input type="file" id="file-input" accept=".pdf" onchange="handleFileUpload(event)">
+    <canvas id="pdf-canvas"></canvas>
+    <div id="controls">
+        <button id="prev-btn" onclick="previousPage()">Previous</button>
+        <span id="page-counter">0 / 0</span>
+        <button id="next-btn" onclick="nextPage()">Next</button>
+    </div>
+
+    <!-- Import PDF.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
